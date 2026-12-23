@@ -1,0 +1,181 @@
+﻿item_id,lang,true_model
+1,en,Model 3: mBART-large-50 (LoRA)
+2,ar,Model 1: GRU + Attn
+3,en,Model 1: GRU + Attn
+4,en,Model 2: Scratch Transformer
+5,en,Model 2: Scratch Transformer
+6,en,Model 1: GRU + Attn
+7,en,Model 2: Scratch Transformer
+8,en,Model 2: Scratch Transformer
+9,en,Model 3: mBART-large-50 (LoRA)
+10,ar,Model 2: Scratch Transformer
+11,ar,Model 2: Scratch Transformer
+12,en,Model 3: mBART-large-50 (LoRA)
+13,en,Model 3: mBART-large-50 (LoRA)
+14,ar,Model 2: Scratch Transformer
+15,ar,Model 3: mBART-large-50 (LoRA)
+16,ar,Model 1: GRU + Attn
+17,en,Model 1: GRU + Attn
+18,ar,Model 2: Scratch Transformer
+19,en,Model 1: GRU + Attn
+20,ar,Model 3: mBART-large-50 (LoRA)
+21,ar,Model 1: GRU + Attn
+22,en,Model 1: GRU + Attn
+23,en,Model 2: Scratch Transformer
+24,ar,Model 1: GRU + Attn
+25,ar,Model 1: GRU + Attn
+26,ar,Model 2: Scratch Transformer
+27,ar,Model 2: Scratch Transformer
+28,en,Model 1: GRU + Attn
+29,en,Model 1: GRU + Attn
+30,ar,Model 2: Scratch Transformer
+31,ar,Model 3: mBART-large-50 (LoRA)
+32,en,Model 1: GRU + Attn
+33,ar,Model 2: Scratch Transformer
+34,en,Model 2: Scratch Transformer
+35,en,Model 1: GRU + Attn
+36,ar,Model 3: mBART-large-50 (LoRA)
+37,en,Model 2: Scratch Transformer
+38,en,Model 1: GRU + Attn
+39,en,Model 3: mBART-large-50 (LoRA)
+40,ar,Model 2: Scratch Transformer
+41,en,Model 2: Scratch Transformer
+42,ar,Model 1: GRU + Attn
+43,en,Model 1: GRU + Attn
+44,en,Model 1: GRU + Attn
+45,en,Model 1: GRU + Attn
+46,ar,Model 1: GRU + Attn
+47,en,Model 3: mBART-large-50 (LoRA)
+48,en,Model 2: Scratch Transformer
+49,ar,Model 1: GRU + Attn
+50,ar,Model 2: Scratch Transformer
+51,en,Model 1: GRU + Attn
+52,en,Model 3: mBART-large-50 (LoRA)
+53,ar,Model 1: GRU + Attn
+54,en,Model 1: GRU + Attn
+55,en,Model 1: GRU + Attn
+56,en,Model 1: GRU + Attn
+57,ar,Model 3: mBART-large-50 (LoRA)
+58,ar,Model 1: GRU + Attn
+59,ar,Model 3: mBART-large-50 (LoRA)
+60,ar,Model 1: GRU + Attn
+61,en,Model 3: mBART-large-50 (LoRA)
+62,ar,Model 2: Scratch Transformer
+63,en,Model 2: Scratch Transformer
+64,en,Model 3: mBART-large-50 (LoRA)
+65,ar,Model 1: GRU + Attn
+66,ar,Model 3: mBART-large-50 (LoRA)
+67,en,Model 1: GRU + Attn
+68,ar,Model 1: GRU + Attn
+69,en,Model 3: mBART-large-50 (LoRA)
+70,ar,Model 2: Scratch Transformer
+71,ar,Model 2: Scratch Transformer
+72,ar,Model 2: Scratch Transformer
+73,en,Model 3: mBART-large-50 (LoRA)
+74,en,Model 2: Scratch Transformer
+75,ar,Model 2: Scratch Transformer
+76,en,Model 2: Scratch Transformer
+77,en,Model 2: Scratch Transformer
+78,ar,Model 3: mBART-large-50 (LoRA)
+79,en,Model 1: GRU + Attn
+80,ar,Model 3: mBART-large-50 (LoRA)
+81,ar,Model 3: mBART-large-50 (LoRA)
+82,en,Model 2: Scratch Transformer
+83,en,Model 2: Scratch Transformer
+84,en,Model 3: mBART-large-50 (LoRA)
+85,ar,Model 3: mBART-large-50 (LoRA)
+86,en,Model 2: Scratch Transformer
+87,en,Model 2: Scratch Transformer
+88,ar,Model 1: GRU + Attn
+89,ar,Model 1: GRU + Attn
+90,ar,Model 3: mBART-large-50 (LoRA)
+91,ar,Model 1: GRU + Attn
+92,en,Model 2: Scratch Transformer
+93,en,Model 2: Scratch Transformer
+94,en,Model 3: mBART-large-50 (LoRA)
+95,ar,Model 3: mBART-large-50 (LoRA)
+96,ar,Model 3: mBART-large-50 (LoRA)
+97,ar,Model 2: Scratch Transformer
+98,en,Model 1: GRU + Attn
+99,ar,Model 3: mBART-large-50 (LoRA)
+100,ar,Model 3: mBART-large-50 (LoRA)
+101,en,Model 2: Scratch Transformer
+102,ar,Model 3: mBART-large-50 (LoRA)
+103,en,Model 1: GRU + Attn
+104,ar,Model 3: mBART-large-50 (LoRA)
+105,ar,Model 1: GRU + Attn
+106,ar,Model 3: mBART-large-50 (LoRA)
+107,en,Model 2: Scratch Transformer
+108,ar,Model 2: Scratch Transformer
+109,en,Model 1: GRU + Attn
+110,ar,Model 2: Scratch Transformer
+111,ar,Model 1: GRU + Attn
+112,en,Model 1: GRU + Attn
+113,en,Model 3: mBART-large-50 (LoRA)
+114,ar,Model 2: Scratch Transformer
+115,en,Model 2: Scratch Transformer
+116,en,Model 2: Scratch Transformer
+117,en,Model 1: GRU + Attn
+118,ar,Model 1: GRU + Attn
+119,ar,Model 1: GRU + Attn
+120,ar,Model 2: Scratch Transformer
+121,ar,Model 2: Scratch Transformer
+122,ar,Model 3: mBART-large-50 (LoRA)
+123,en,Model 1: GRU + Attn
+124,ar,Model 3: mBART-large-50 (LoRA)
+125,ar,Model 3: mBART-large-50 (LoRA)
+126,ar,Model 3: mBART-large-50 (LoRA)
+127,ar,Model 3: mBART-large-50 (LoRA)
+128,en,Model 3: mBART-large-50 (LoRA)
+129,en,Model 2: Scratch Transformer
+130,en,Model 1: GRU + Attn
+131,ar,Model 1: GRU + Attn
+132,ar,Model 3: mBART-large-50 (LoRA)
+133,ar,Model 2: Scratch Transformer
+134,ar,Model 1: GRU + Attn
+135,ar,Model 2: Scratch Transformer
+136,en,Model 1: GRU + Attn
+137,en,Model 2: Scratch Transformer
+138,ar,Model 2: Scratch Transformer
+139,ar,Model 1: GRU + Attn
+140,en,Model 3: mBART-large-50 (LoRA)
+141,en,Model 3: mBART-large-50 (LoRA)
+142,ar,Model 3: mBART-large-50 (LoRA)
+143,en,Model 3: mBART-large-50 (LoRA)
+144,en,Model 3: mBART-large-50 (LoRA)
+145,en,Model 3: mBART-large-50 (LoRA)
+146,ar,Model 2: Scratch Transformer
+147,en,Model 1: GRU + Attn
+148,ar,Model 1: GRU + Attn
+149,ar,Model 2: Scratch Transformer
+150,ar,Model 3: mBART-large-50 (LoRA)
+151,en,Model 3: mBART-large-50 (LoRA)
+152,ar,Model 2: Scratch Transformer
+153,en,Model 2: Scratch Transformer
+154,en,Model 1: GRU + Attn
+155,en,Model 3: mBART-large-50 (LoRA)
+156,en,Model 3: mBART-large-50 (LoRA)
+157,ar,Model 1: GRU + Attn
+158,ar,Model 2: Scratch Transformer
+159,en,Model 3: mBART-large-50 (LoRA)
+160,ar,Model 1: GRU + Attn
+161,ar,Model 3: mBART-large-50 (LoRA)
+162,en,Model 3: mBART-large-50 (LoRA)
+163,ar,Model 2: Scratch Transformer
+164,en,Model 2: Scratch Transformer
+165,en,Model 3: mBART-large-50 (LoRA)
+166,ar,Model 1: GRU + Attn
+167,en,Model 3: mBART-large-50 (LoRA)
+168,en,Model 2: Scratch Transformer
+169,en,Model 3: mBART-large-50 (LoRA)
+170,en,Model 3: mBART-large-50 (LoRA)
+171,en,Model 2: Scratch Transformer
+172,ar,Model 1: GRU + Attn
+173,ar,Model 3: mBART-large-50 (LoRA)
+174,ar,Model 3: mBART-large-50 (LoRA)
+175,ar,Model 2: Scratch Transformer
+176,en,Model 1: GRU + Attn
+177,ar,Model 1: GRU + Attn
+178,en,Model 3: mBART-large-50 (LoRA)
+179,ar,Model 1: GRU + Attn
+180,en,Model 2: Scratch Transformer
